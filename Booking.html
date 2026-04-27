@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Booking Form</title>
+</head>
+
+<body style="margin:0; padding:0; font-family:Arial, sans-serif; background:url('img/20231103_074232.png') no-repeat center center fixed; background-size:100% 100%;">
+
+<div style="width:90%; margin:auto; padding-top:45px; display:flex; justify-content:space-between; align-items:flex-start;">
+
+    <!-- Left Side -->
+    <div style="width:38%; min-width:250px; text-align:left; color:white;">
+
+        <img src="img/1698989666760-removebg-preview.png"
+        style="height:310px; width:auto; margin-left:15px;">
+
+        <h1 style="margin-top:20px; margin-left:15px; font-size:30px; line-height:1.1;">
+            Enjoy Your Holidays
+        </h1>
+
+    </div>
+
+    <!-- Right Side -->
+    <div style="width:55%; min-width:300px; background:rgba(120,20,120,0.15); padding:22px 28px; border-radius:18px;">
+
+        <h2 style="text-align:center; font-size:25px; margin:0 0 18px 0; color:#222; font-weight:650;">
+            Hotel Booking Form
+        </h2>
+
+        <form>
+
+            <!-- Name -->
+            <p style="color:#0066ff; font-size:16px; font-weight:bold; margin:0 0 6px 0;">NAME</p>
+
+            <div style="display:flex; gap:12px; margin-bottom:14px;">
+                <input type="text" placeholder="First Name"
+                style="width:50%; height:40px; border:none; border-radius:6px; padding-left:12px; font-size:15px;">
+
+                <input type="text" placeholder="Last Name"
+                style="width:50%; height:40px; border:none; border-radius:6px; padding-left:12px; font-size:15px;">
+            </div>
+
+            <!-- Email -->
+            <p style="color:#0066ff; font-size:16px; font-weight:bold; margin:0 0 6px 0;">EMAIL ADDRESS</p>
+
+            <input type="email" placeholder="xyz@gmail.com"
+            style="width:100%; height:40px; border:none; border-radius:6px; padding-left:12px; font-size:15px; margin-bottom:14px;">
+
+            <!-- Phone + Room -->
+            <div style="display:flex; gap:16px; margin-bottom:14px;">
+
+                <div style="width:56%; margin-right:30px;">
+                    <p style="color:#0066ff; font-size:16px; font-weight:bold; margin:0 0 6px 0;">PHONE NUMBER</p>
+
+                    <input type="number" placeholder="+91 xxxxx xxxxx"
+                    style="width:100%; height:40px; border:none; border-radius:6px; padding-left:12px; font-size:15px;">
+                </div>
+
+                <div style="width:44%;">
+                    <p style="color:#0066ff; font-size:16px; font-weight:bold; margin:0 0 10px 0;">ROOM TYPE</p>
+
+                    <label style="font-size:15px; color:white;">
+                        <input type="radio" name="room"> A/C
+                    </label>
+
+                    <label style="font-size:15px; color:white; margin-left:12px;">
+                        <input type="radio" name="room"> NON-A/C
+                    </label>
+                </div>
+
+            </div>
+
+            <!-- Dates -->
+            <div style="display:flex; gap:12px; margin-bottom:14px;">
+
+                <div style="width:40%; margin-right:50px;">
+                    <p style="color:#0066ff; font-size:16px; font-weight:bold; margin:0 0 6px 0;">CHECK-IN DATE</p>
+
+                    <input type="date"
+                    style="width:100%; height:40px; border:none; border-radius:6px; padding:0 10px; font-size:15px;">
+                </div>
+
+                <div style="width:40%;">
+                    <p style="color:#0066ff; font-size:16px; font-weight:bold; margin:0 0 6px 0;">CHECK-OUT DATE</p>
+
+                    <input type="date"
+                    style="width:100%; height:40px; border:none; border-radius:6px; padding:0 10px; font-size:15px;">
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div style="display:flex; gap:12px; align-items:end;">
+
+                <div style="width:28%; margin:0px 10px;">
+                    <p style="color:#0066ff; font-size:14px; font-weight:bold; margin:0 0 6px 0;">ADULTS</p>
+
+                    <input type="number" placeholder="Adults"
+                    style="width:100%; height:40px; border:none; border-radius:6px; padding-left:12px; font-size:15px;">
+                </div>
+
+                <div style="width:28%; margin:0px 10px;">
+                    <p style="color:#0066ff; font-size:14px; font-weight:bold; margin:0 0 6px 0;">CHILDREN</p>
+
+                    <input type="number" placeholder="Children"
+                    style="width:100%; height:40px; border:none; border-radius:6px; padding-left:12px; font-size:15px;">
+                </div>
+
+                <button type="submit"
+                style="width:36%; height:40px; background:#0066ff; color:white; border:none; border-radius:6px; font-size:16px; cursor:pointer;">
+                    Book Now
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
